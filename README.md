@@ -2,18 +2,23 @@
 
 **`Desenvolvedor Junior`**
 
-Prazer! Meu nome é Marcos Vinicius, tenho 29 anos e sou formado em Análise e Desenvolvimento de Sistemas.
+# Olá! Prazer. 👋
 
-Ao longo da minha trajetória profissional desenvolvi experiência em liderança de equipes, atendimento ao cliente e resolução de problemas, o que fortaleceu habilidades como comunicação, organização, tomada de decisão e resiliência.
+Sou formado em **Análise e Desenvolvimento de Sistemas** e profissional da área de Tecnologia, com experiência em suporte técnico, atendimento de demandas corporativas e desenvolvimento de soluções web.
 
-Minha história com tecnologia começou cedo: aos 12 anos montei meu primeiro computador utilizando peças de sucata. Essa curiosidade se transformou em paixão e, nos últimos anos, decidi aprofundar meus estudos na área de desenvolvimento.
+Minha trajetória profissional me proporcionou experiência com resolução de problemas, atendimento ao cliente, gestão de processos e trabalho em equipe. Atualmente, atuo como **Analista de Suporte Técnico Júnior na Foundever**, trabalhando com suporte remoto, diagnóstico de problemas, configuração de equipamentos e ferramentas corporativas como ServiceNow, Microsoft Dynamics e Power BI.
 
-Hoje estudo e aplico HTML, CSS, JavaScript (ES6+), além de possuir conhecimento no funcionamento de APIs REST, uso de JSON e conceitos de integração entre sistemas. Em meus projetos busco construir interfaces web funcionais, responsivas e conectadas a serviços externos.
+Minha conexão com a tecnologia começou cedo. Aos 12 anos, montei meu primeiro computador utilizando peças de sucata. O que começou como curiosidade se transformou em interesse profissional e, posteriormente, em uma formação na área de tecnologia.
 
-Destaco minha proatividade ao identificar desafios no desenvolvimento e propor soluções viáveis, sempre buscando evolução constante e boas práticas de código.
+No desenvolvimento de software, tenho conhecimentos em **JavaScript (ES6+), HTML5, CSS3, APIs REST, JSON e Git**, além de experiência prática na construção de aplicações web e integração com serviços externos.
 
-Aqui no GitHub você encontrará projetos pessoais e experimentos práticos envolvendo desenvolvimento web e consumo de APIs, que refletem minha jornada de aprendizado e evolução na área de tecnologia.
+Um dos projetos que destaco é o **Fila Delivery**, uma solução SaaS desenvolvida com apoio de ferramentas de inteligência artificial e atualmente utilizada por uma hamburgueria. O sistema auxilia na organização e sinalização dos pedidos prontos, melhorando a comunicação entre cozinha e balcão e otimizando o fluxo de atendimento.
 
+Acredito que a tecnologia deve resolver problemas reais. Por isso, busco desenvolver soluções funcionais, explorar novas ferramentas e aprimorar continuamente meus conhecimentos em desenvolvimento de software.
+
+**Meu objetivo é continuar evoluindo profissionalmente na área de tecnologia, especialmente em desenvolvimento de sistemas, contribuindo com soluções que gerem valor para pessoas e negócios.**
+
+🚀 Seja bem-vindo ao meu GitHub! Aqui compartilho projetos, experimentos e aplicações que representam minha evolução na tecnologia.
 
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mvinicius.developer@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mvinicius-developer/)
